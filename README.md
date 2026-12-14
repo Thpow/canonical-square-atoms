@@ -56,6 +56,10 @@ This is a genuine construction mechanism, not a complexity result. Toy examples 
 
 No end-to-end factoring algorithm, RSA break, or real-target implementation is included.
 
+## Collaboration
+
+Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
+
 ## Keywords
 
 number theory, integer factorization, number field sieve, algebraic number theory, lattice methods, quadratic forms
